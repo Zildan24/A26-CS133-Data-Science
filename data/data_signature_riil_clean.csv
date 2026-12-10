@@ -1,0 +1,120 @@
+Tanggal,Waktu_Transaksi,ID_Transaksi,ID_Produk,Nama_Produk,ID_Kategori,Nama_Kategori,ID_Varian,Varian,Jumlah,Harga_Satuan_Rp,Diskon_Rp,Penjualan_Kotor_Rp,Pajak_Rp,Penjualan_Bersih_Rp,Kanal_Penjualan,Ada_Event,Nama_Event,Status_Transaksi,Metode_Pembayaran,Label_Data
+2026-10-01,12:00:00,POS-202610-0001,3,Dark Terror,1,Signature Coffee,3,Cold,4,32000,0,128000,12800,140800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-01,12:00:00,POS-202610-0002,4,Jegeur Bageur,1,Signature Coffee,4,Cold,2,32000,0,64000,6400,70400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-01,12:00:00,POS-202610-0003,2,Merry Gloss,1,Signature Coffee,2,Cold,8,35000,0,280000,28000,308000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-01,12:00:00,POS-202610-0004,1,The Lost Sheep,1,Signature Coffee,1,Cold,9,35000,0,315000,31500,346500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-02,12:00:00,POS-202610-0005,3,Dark Terror,1,Signature Coffee,3,Cold,7,32000,0,224000,22400,246400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-02,12:00:00,POS-202610-0006,4,Jegeur Bageur,1,Signature Coffee,4,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-02,12:00:00,POS-202610-0007,2,Merry Gloss,1,Signature Coffee,2,Cold,10,35000,0,350000,35000,385000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-02,12:00:00,POS-202610-0008,1,The Lost Sheep,1,Signature Coffee,1,Cold,5,35000,0,175000,17500,192500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-03,12:00:00,POS-202610-0009,3,Dark Terror,1,Signature Coffee,3,Cold,11,32000,0,352000,35200,387200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-03,12:00:00,POS-202610-0010,4,Jegeur Bageur,1,Signature Coffee,4,Cold,2,32000,0,64000,6400,70400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-03,12:00:00,POS-202610-0011,2,Merry Gloss,1,Signature Coffee,2,Cold,19,35000,0,665000,66500,731500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-03,12:00:00,POS-202610-0012,1,The Lost Sheep,1,Signature Coffee,1,Cold,14,35000,0,490000,49000,539000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-04,12:00:00,POS-202610-0013,3,Dark Terror,1,Signature Coffee,3,Cold,10,32000,0,320000,32000,342400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-04,12:00:00,POS-202610-0014,4,Jegeur Bageur,1,Signature Coffee,4,Cold,1,32000,0,32000,3200,35200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-04,12:00:00,POS-202610-0015,2,Merry Gloss,1,Signature Coffee,2,Cold,13,35000,0,455000,45500,493500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-04,12:00:00,POS-202610-0016,1,The Lost Sheep,1,Signature Coffee,1,Cold,17,35000,0,595000,59500,644000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-05,12:00:00,POS-202610-0017,3,Dark Terror,1,Signature Coffee,3,Cold,6,32000,0,192000,19200,211200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-05,12:00:00,POS-202610-0018,4,Jegeur Bageur,1,Signature Coffee,4,Cold,4,32000,0,128000,12800,140800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-05,12:00:00,POS-202610-0019,2,Merry Gloss,1,Signature Coffee,2,Cold,4,35000,0,140000,14000,154000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-05,12:00:00,POS-202610-0020,1,The Lost Sheep,1,Signature Coffee,1,Cold,4,35000,0,140000,14000,154000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-06,12:00:00,POS-202610-0021,3,Dark Terror,1,Signature Coffee,3,Cold,4,32000,0,128000,12800,140800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-06,12:00:00,POS-202610-0022,4,Jegeur Bageur,1,Signature Coffee,4,Cold,2,32000,0,64000,6400,70400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-06,12:00:00,POS-202610-0023,2,Merry Gloss,1,Signature Coffee,2,Cold,8,35000,0,280000,28000,308000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-06,12:00:00,POS-202610-0024,1,The Lost Sheep,1,Signature Coffee,1,Cold,7,35000,0,245000,24500,269500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-07,12:00:00,POS-202610-0025,3,Dark Terror,1,Signature Coffee,3,Cold,13,32000,0,416000,41600,457600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-07,12:00:00,POS-202610-0026,4,Jegeur Bageur,1,Signature Coffee,4,Cold,1,32000,0,32000,3200,35200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-07,12:00:00,POS-202610-0027,2,Merry Gloss,1,Signature Coffee,2,Cold,15,35000,0,525000,52500,577500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-07,12:00:00,POS-202610-0028,1,The Lost Sheep,1,Signature Coffee,1,Cold,8,35000,0,280000,28000,308000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-08,12:00:00,POS-202610-0029,3,Dark Terror,1,Signature Coffee,3,Cold,14,32000,0,448000,44800,492800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-08,12:00:00,POS-202610-0030,4,Jegeur Bageur,1,Signature Coffee,4,Cold,6,32000,0,192000,19200,211200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-08,12:00:00,POS-202610-0031,2,Merry Gloss,1,Signature Coffee,2,Cold,13,35000,0,455000,45500,500500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-08,12:00:00,POS-202610-0032,1,The Lost Sheep,1,Signature Coffee,1,Cold,16,35000,0,560000,56000,616000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-09,12:00:00,POS-202610-0033,3,Dark Terror,1,Signature Coffee,3,Cold,4,32000,0,128000,12800,140800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-09,12:00:00,POS-202610-0034,4,Jegeur Bageur,1,Signature Coffee,4,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-09,12:00:00,POS-202610-0035,2,Merry Gloss,1,Signature Coffee,2,Cold,3,35000,0,105000,10500,115500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-09,12:00:00,POS-202610-0036,1,The Lost Sheep,1,Signature Coffee,1,Cold,9,35000,0,315000,31500,346500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-10,12:00:00,POS-202610-0037,3,Dark Terror,1,Signature Coffee,3,Cold,12,32000,0,384000,38400,422400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-10,12:00:00,POS-202610-0038,4,Jegeur Bageur,1,Signature Coffee,4,Cold,1,32000,0,32000,3200,35200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-10,12:00:00,POS-202610-0039,2,Merry Gloss,1,Signature Coffee,2,Cold,12,35000,0,420000,42000,462000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-10,12:00:00,POS-202610-0040,1,The Lost Sheep,1,Signature Coffee,1,Cold,17,35000,0,595000,59500,654500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-11,12:00:00,POS-202610-0041,3,Dark Terror,1,Signature Coffee,3,Cold,8,32000,0,256000,25600,281600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-11,12:00:00,POS-202610-0042,2,Merry Gloss,1,Signature Coffee,2,Cold,11,35000,0,385000,38500,423500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-11,12:00:00,POS-202610-0043,1,The Lost Sheep,1,Signature Coffee,1,Cold,7,35000,0,245000,24500,269500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-12,12:00:00,POS-202610-0044,3,Dark Terror,1,Signature Coffee,3,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-12,12:00:00,POS-202610-0045,4,Jegeur Bageur,1,Signature Coffee,4,Cold,1,32000,0,32000,3200,35200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-12,12:00:00,POS-202610-0046,2,Merry Gloss,1,Signature Coffee,2,Cold,7,35000,0,245000,24500,269500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-12,12:00:00,POS-202610-0047,1,The Lost Sheep,1,Signature Coffee,1,Cold,7,35000,0,245000,24500,269500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-13,12:00:00,POS-202610-0048,3,Dark Terror,1,Signature Coffee,3,Cold,8,32000,0,256000,25600,281600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-13,12:00:00,POS-202610-0049,4,Jegeur Bageur,1,Signature Coffee,4,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-13,12:00:00,POS-202610-0050,2,Merry Gloss,1,Signature Coffee,2,Cold,12,35000,0,420000,42000,462000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-13,12:00:00,POS-202610-0051,1,The Lost Sheep,1,Signature Coffee,1,Cold,9,35000,0,315000,31500,346500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-14,12:00:00,POS-202610-0052,3,Dark Terror,1,Signature Coffee,3,Cold,7,32000,0,224000,22400,246400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-14,12:00:00,POS-202610-0053,4,Jegeur Bageur,1,Signature Coffee,4,Cold,2,32000,0,64000,6400,70400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-14,12:00:00,POS-202610-0054,2,Merry Gloss,1,Signature Coffee,2,Cold,8,35000,0,280000,28000,308000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-14,12:00:00,POS-202610-0055,1,The Lost Sheep,1,Signature Coffee,1,Cold,9,35000,0,315000,31500,346500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-15,12:00:00,POS-202610-0056,3,Dark Terror,1,Signature Coffee,3,Cold,4,32000,0,128000,12800,140800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-15,12:00:00,POS-202610-0057,4,Jegeur Bageur,1,Signature Coffee,4,Cold,8,32000,0,256000,25600,281600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-15,12:00:00,POS-202610-0058,2,Merry Gloss,1,Signature Coffee,2,Cold,9,35000,0,315000,31500,346500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-15,12:00:00,POS-202610-0059,1,The Lost Sheep,1,Signature Coffee,1,Cold,10,35000,0,350000,35000,385000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-16,12:00:00,POS-202610-0060,3,Dark Terror,1,Signature Coffee,3,Cold,5,32000,0,160000,16000,176000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-16,12:00:00,POS-202610-0061,4,Jegeur Bageur,1,Signature Coffee,4,Cold,2,32000,0,64000,6400,70400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-16,12:00:00,POS-202610-0062,2,Merry Gloss,1,Signature Coffee,2,Cold,6,35000,0,210000,21000,231000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-16,12:00:00,POS-202610-0063,1,The Lost Sheep,1,Signature Coffee,1,Cold,11,35000,0,385000,38500,423500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-17,12:00:00,POS-202610-0064,3,Dark Terror,1,Signature Coffee,3,Cold,13,32000,0,416000,41600,457600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-17,12:00:00,POS-202610-0065,4,Jegeur Bageur,1,Signature Coffee,4,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-17,12:00:00,POS-202610-0066,2,Merry Gloss,1,Signature Coffee,2,Cold,10,35000,0,350000,35000,385000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-17,12:00:00,POS-202610-0067,1,The Lost Sheep,1,Signature Coffee,1,Cold,25,35000,0,875000,87500,962500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-18,12:00:00,POS-202610-0068,3,Dark Terror,1,Signature Coffee,3,Cold,6,32000,0,192000,19200,211200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-18,12:00:00,POS-202610-0069,2,Merry Gloss,1,Signature Coffee,2,Cold,4,35000,0,140000,14000,154000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-18,12:00:00,POS-202610-0070,1,The Lost Sheep,1,Signature Coffee,1,Cold,23,35000,0,805000,80500,885500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-19,12:00:00,POS-202610-0071,3,Dark Terror,1,Signature Coffee,3,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-19,12:00:00,POS-202610-0072,2,Merry Gloss,1,Signature Coffee,2,Cold,4,35000,0,140000,14000,154000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-19,12:00:00,POS-202610-0073,1,The Lost Sheep,1,Signature Coffee,1,Cold,2,35000,0,70000,7000,77000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-20,12:00:00,POS-202610-0074,3,Dark Terror,1,Signature Coffee,3,Cold,5,32000,0,160000,16000,176000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-20,12:00:00,POS-202610-0075,4,Jegeur Bageur,1,Signature Coffee,4,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-20,12:00:00,POS-202610-0076,2,Merry Gloss,1,Signature Coffee,2,Cold,5,35000,0,175000,17500,192500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-20,12:00:00,POS-202610-0077,1,The Lost Sheep,1,Signature Coffee,1,Cold,5,35000,0,175000,17500,192500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-21,12:00:00,POS-202610-0078,3,Dark Terror,1,Signature Coffee,3,Cold,4,32000,0,128000,12800,140800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-21,12:00:00,POS-202610-0079,4,Jegeur Bageur,1,Signature Coffee,4,Cold,5,32000,0,160000,16000,176000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-21,12:00:00,POS-202610-0080,2,Merry Gloss,1,Signature Coffee,2,Cold,16,35000,0,560000,56000,616000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-21,12:00:00,POS-202610-0081,1,The Lost Sheep,1,Signature Coffee,1,Cold,13,35000,0,455000,45500,500500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-22,12:00:00,POS-202610-0082,3,Dark Terror,1,Signature Coffee,3,Cold,5,32000,0,160000,16000,176000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-22,12:00:00,POS-202610-0083,4,Jegeur Bageur,1,Signature Coffee,4,Cold,1,32000,0,32000,3200,35200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-22,12:00:00,POS-202610-0084,2,Merry Gloss,1,Signature Coffee,2,Cold,11,35000,0,385000,38500,423500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-22,12:00:00,POS-202610-0085,1,The Lost Sheep,1,Signature Coffee,1,Cold,11,35000,0,385000,38500,423500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-23,12:00:00,POS-202610-0086,3,Dark Terror,1,Signature Coffee,3,Cold,8,32000,0,256000,25600,281600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-23,12:00:00,POS-202610-0087,4,Jegeur Bageur,1,Signature Coffee,4,Cold,8,32000,0,256000,25600,281600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-23,12:00:00,POS-202610-0088,2,Merry Gloss,1,Signature Coffee,2,Cold,17,35000,0,595000,59500,654500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-23,12:00:00,POS-202610-0089,1,The Lost Sheep,1,Signature Coffee,1,Cold,6,35000,0,210000,21000,231000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-24,12:00:00,POS-202610-0090,3,Dark Terror,1,Signature Coffee,3,Cold,35,32000,0,1120000,112000,1232000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-24,12:00:00,POS-202610-0091,4,Jegeur Bageur,1,Signature Coffee,4,Cold,11,32000,0,352000,35200,387200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-24,12:00:00,POS-202610-0092,2,Merry Gloss,1,Signature Coffee,2,Cold,36,35000,0,1260000,126000,1386000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-24,12:00:00,POS-202610-0093,1,The Lost Sheep,1,Signature Coffee,1,Cold,11,35000,0,385000,38500,423500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-25,12:00:00,POS-202610-0094,3,Dark Terror,1,Signature Coffee,3,Cold,7,32000,0,224000,22400,246400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-25,12:00:00,POS-202610-0095,4,Jegeur Bageur,1,Signature Coffee,4,Cold,1,32000,0,32000,3200,35200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-25,12:00:00,POS-202610-0096,2,Merry Gloss,1,Signature Coffee,2,Cold,9,35000,0,315000,31500,346500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-25,12:00:00,POS-202610-0097,1,The Lost Sheep,1,Signature Coffee,1,Cold,18,35000,0,630000,63000,693000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-26,12:00:00,POS-202610-0098,3,Dark Terror,1,Signature Coffee,3,Cold,4,32000,0,128000,12800,140800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-26,12:00:00,POS-202610-0099,4,Jegeur Bageur,1,Signature Coffee,4,Cold,1,32000,0,32000,3200,35200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-26,12:00:00,POS-202610-0100,2,Merry Gloss,1,Signature Coffee,2,Cold,11,35000,0,385000,38500,423500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-26,12:00:00,POS-202610-0101,1,The Lost Sheep,1,Signature Coffee,1,Cold,10,35000,0,350000,35000,385000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-27,12:00:00,POS-202610-0102,3,Dark Terror,1,Signature Coffee,3,Cold,8,32000,0,256000,25600,281600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-27,12:00:00,POS-202610-0103,4,Jegeur Bageur,1,Signature Coffee,4,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-27,12:00:00,POS-202610-0104,2,Merry Gloss,1,Signature Coffee,2,Cold,6,35000,0,210000,21000,231000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-27,12:00:00,POS-202610-0105,1,The Lost Sheep,1,Signature Coffee,1,Cold,10,35000,0,350000,35000,385000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-28,12:00:00,POS-202610-0106,3,Dark Terror,1,Signature Coffee,3,Cold,6,32000,0,192000,19200,211200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-28,12:00:00,POS-202610-0107,2,Merry Gloss,1,Signature Coffee,2,Cold,4,35000,0,140000,14000,154000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-28,12:00:00,POS-202610-0108,1,The Lost Sheep,1,Signature Coffee,1,Cold,9,35000,0,315000,31500,346500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-29,12:00:00,POS-202610-0109,3,Dark Terror,1,Signature Coffee,3,Cold,2,32000,0,64000,6400,70400,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-29,12:00:00,POS-202610-0110,2,Merry Gloss,1,Signature Coffee,2,Cold,5,35000,0,175000,17500,192500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-29,12:00:00,POS-202610-0111,1,The Lost Sheep,1,Signature Coffee,1,Cold,14,35000,0,490000,49000,539000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-30,12:00:00,POS-202610-0112,3,Dark Terror,1,Signature Coffee,3,Cold,9,32000,0,288000,28800,316800,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-30,12:00:00,POS-202610-0113,4,Jegeur Bageur,1,Signature Coffee,4,Cold,3,32000,0,96000,9600,105600,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-30,12:00:00,POS-202610-0114,2,Merry Gloss,1,Signature Coffee,2,Cold,14,35000,0,490000,49000,539000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-30,12:00:00,POS-202610-0115,1,The Lost Sheep,1,Signature Coffee,1,Cold,9,35000,0,315000,31500,346500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-31,12:00:00,POS-202610-0116,3,Dark Terror,1,Signature Coffee,3,Cold,20,32000,0,640000,64000,704000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-31,12:00:00,POS-202610-0117,4,Jegeur Bageur,1,Signature Coffee,4,Cold,6,32000,0,192000,19200,211200,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-31,12:00:00,POS-202610-0118,2,Merry Gloss,1,Signature Coffee,2,Cold,23,35000,0,805000,80500,885500,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
+2026-10-31,12:00:00,POS-202610-0119,1,The Lost Sheep,1,Signature Coffee,1,Cold,38,35000,0,1330000,133000,1463000,Outlet (POS Rekap),Tidak,,Selesai,POS Kasir,DATA_RIIL_POS
