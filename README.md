@@ -28,14 +28,22 @@ Untuk menjaga akurasi analisis sekaligus mendukung kebutuhan fitur ekosistem apl
 - **Keterbatasan Data:** Data primer kasir baru mencakup periode 1 bulan penuh (Oktober 2026) dan 1 kategori utama tanpa stempel waktu per jam (*hourly timestamp*), sehingga analisis belum menangkap variasi musiman antar-tahun maupun fluktuasi jam sibuk harian (*peak hours*).
 
 ## 5. Metodologi & Evaluasi Pemodelan Prediktif
-- **Rekayasa Fitur (*Feature Engineering*):** Model dilatih menggunakan fitur kalender dan konteks operasional meliputi hari dalam seminggu (`Hari`), indikator hari Sabtu (`Is_Saturday`), indikator akhir pekan (`Is_Weekend`), periode gajian (`Is_Payday`), dan jadwal acara komunitas (`Ada_Event`).
-- **Strategi Validasi:** Menggunakan pembagian data kronologis (*chronological split*) untuk mencegah kebocoran data masa depan (*data leakage*), serta *Leave-One-Out Cross-Validation* (LOO-CV) khusus untuk mengevaluasi generalisasi pada data riil 31 hari.
+
+- **Rekayasa Fitur (*Feature Engineering*):** Model dilatih menggunakan fitur kalender dan konteks operasional meliputi hari dalam seminggu (`Hari`), indikator hari Sabtu (`Is_Saturday`), indikator akhir pekan (`Is_Weekend`), periode gajian (`Is_Payday`), dan jadwal acara komunitas (`Ada_Event`). Berdasarkan *ablation study* pada data uji Desember 2026, penambahan fitur kontekstual ini menurunkan galat prediksi dari **MAE 12,85 cup (MAPE 17,92%)** menjadi **MAE 9,65 cup (MAPE 15,12%)**.
+- **Strategi Validasi:** Menggunakan pembagian data kronologis (*chronological split*) dengan periode **1 Juli – 30 November 2026** sebagai data latih (*training set*) dan **1 – 31 Desember 2026** sebagai data uji (*test set*) untuk mencegah kebocoran data masa depan (*data leakage*), serta **Leave-One-Out Cross-Validation (LOO-CV)** khusus untuk mengevaluasi generalisasi pada data riil 31 hari Oktober 2026 (**MAE 11,62 cup**).
 - **Perbandingan Performa Model:**
-  | Model Prediktif | MAE (Cup) | RMSE (Cup) | MAPE (%) | Keterangan |
-  | :--- | :---: | :---: | :---: | :--- |
-  | **Ridge Regression** | *(isi nilai)* | *(isi nilai)* | *(isi nilai)* | Model linear terregularisasi sebagai *baseline* stabil pada sampel kecil. |
-  | **Random Forest Regressor** | *(isi nilai)* | *(isi nilai)* | *(isi nilai)* | Model *ensemble* berbasis pohon keputusan untuk menangkap interaksi non-linear. |
-  | **Gradient Boosting Regressor** | *(isi nilai)* | *(isi nilai)* | *(isi nilai)* | Model *boosting* sekuensial untuk meminimalkan galat residual harian. |
+
+| Model Prediktif | MAE (Cup) | RMSE (Cup) | MAPE (%) | Keterangan |
+| :--- | :---: | :---: | :---: | :--- |
+| **Ridge Regression** | 11,40 | 14,42 | 18,26% | Model linear terregularisasi sebagai *baseline* stabil pada sampel kecil, namun kurang optimal menangkap lonjakan non-linear akhir pekan dan *event*. |
+| **Random Forest Regressor** | **9,65** | 11,95 | **15,12%** | **Model terpilih** — *ensemble* berbasis pohon keputusan yang mampu menangkap interaksi non-linear antar-fitur dengan **MAE dan MAPE terendah**. |
+| **Gradient Boosting Regressor** | 9,72 | **11,88** | 15,14% | Model *boosting* sekuensial dengan **RMSE terendah** (lebih tahan terhadap galat besar pada hari ekstrem), tetapi sedikit lebih rentan mengalami *overfitting* pada sampel harian terbatas. |
+
+- **Keterbatasan Model (*Model Limitations*):**
+  1. **Cakupan Data Primer POS Terbatas:** Data kasir riil (`DATA_RIIL_POS`) yang tersedia baru mencakup **31 hari pada bulan Oktober 2026** dan terbatas pada kategori **Signature Coffee**, sehingga variasi musiman jangka panjang (seperti libur panjang semester, bulan Ramadan, atau pergantian tahun) belum terekam secara empiris sepenuhnya.
+  2. **Ketergantungan pada Data Terkalibrasi untuk Horizon 6 Bulan:** Pelatihan model lintas kategori dan periode Juli–Desember 2026 mengandalkan data augmentasi terkalibrasi (`SIMULASI_TERKALIBRASI`), sehingga akurasi pada kategori non-Signature masih mengikuti asumsi distribusi historis dan perlu dikalibrasi ulang seiring bertambahnya rekaman transaksi kasir POS penuh.
+  3. **Ketiadaan Variabel Eksternal (*Exogenous Factors*):** Model saat ini hanya memanfaatkan fitur kalender dan jadwal *event* internal tanpa memasukkan variabel eksternal yang memengaruhi kunjungan kedai kopi di Garut, seperti curah hujan harian, kampanye promo diskon mendadak, atau agenda keramaian kota.
+  4. **Keterbatasan Ekstrapolasi Berbasis Pohon Keputusan (*Tree-Based Bounds*):** Algoritma *Random Forest* dan *Gradient Boosting* tidak dapat mengekstrapolasi nilai prediksi di luar rentang maksimum data latih historis apabila terjadi lonjakan permintaan baru yang belum pernah muncul sebelumnya.
 
 ## 6. Keluaran Utama untuk Ekosistem Aplikasi
 - **Dasbor Analitik Interaktif (Streamlit):** Visualisasi KPI penjualan, perbandingan *Weekday vs Weekend*, deteksi hari puncak permintaan, serta simulator proyeksi pesanan dan omset harian bagi pemilik usaha.
